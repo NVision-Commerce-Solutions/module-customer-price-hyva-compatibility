@@ -46,4 +46,6 @@ $product = $block->getProduct();
         }
     })()
 </script>
-<?php $hyvaCsp->registerInlineScript() ?>
+<?php if (isset($hyvaCsp) && method_exists($hyvaCsp, 'registerInlineScript')) {
+    $hyvaCsp->registerInlineScript();
+} ?>
